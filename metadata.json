@@ -1,0 +1,7 @@
+{
+  "name": "MaceBox Scholar",
+  "description": "An AI-powered research assistant and study companion with focus tools and generative audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
